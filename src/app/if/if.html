@@ -1,0 +1,8 @@
+<!-- <div *ngIf="isVisible; else elseBlock">Es visible</div> -->
+<!-- <ng-template #elseBlock>Contenido Oculto</ng-template> -->
+
+@if(isVisible) {
+<div> Es visible </div>
+} @else {
+<span> Contenido Oculto </span>
+}

@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { If } from './if/if';
+import { For } from './for/for';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [If, For],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
